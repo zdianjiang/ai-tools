@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ssh-mcp": {
+      "command": "/home/zhong/plugins/ssh-mcp/bin/ssh-mcp",
+      "args": []
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ssh-mcp": {
+      "command": "/path/to/ssh-mcp/bin/ssh-mcp",
+      "args": []
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ssh-mcp": {
+      "command": "C:\\Users\\zhong\\plugins\\ssh-mcp\\bin\\ssh-mcp.exe",
+      "args": []
+    }
+  }
+}

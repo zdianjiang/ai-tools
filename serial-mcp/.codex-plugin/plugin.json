@@ -1,0 +1,35 @@
+{
+  "name": "serial-mcp",
+  "version": "0.2.0+codex.20260614113035",
+  "description": "Serial-port read, write, exchange, persistent monitor, and signal debugging tools for Codex.",
+  "author": {
+    "name": "Local developer"
+  },
+  "keywords": [
+    "serial",
+    "uart",
+    "com-port",
+    "mcp",
+    "golang"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Serial MCP",
+    "shortDescription": "Read, write, continuously monitor, and debug local serial ports.",
+    "longDescription": "Serial MCP exposes local UART/COM-port operations to Codex through a Go MCP stdio server, including persistent sessions for continuous listening.",
+    "developerName": "Local developer",
+    "category": "Developer Tools",
+    "capabilities": [
+      "MCP Tools",
+      "Serial I/O",
+      "Persistent Sessions",
+      "Hardware Debugging"
+    ],
+    "defaultPrompt": [
+      "List available serial ports.",
+      "Read COM3 at 115200 baud.",
+      "Send a hex frame and read the reply."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

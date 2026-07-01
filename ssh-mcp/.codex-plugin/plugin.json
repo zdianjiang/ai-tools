@@ -1,0 +1,28 @@
+{
+  "name": "ssh-mcp",
+  "version": "0.1.0",
+  "description": "SSH command execution, persistent shell sessions, and SCP-style file transfer tools for Codex.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SSH MCP",
+    "shortDescription": "Run SSH commands, keep shell sessions open, and transfer files with SCP.",
+    "longDescription": "SSH MCP exposes SSH command execution, persistent interactive shells, and SCP-style upload and download workflows to Codex through a Go MCP stdio server.",
+    "developerName": "Local developer",
+    "category": "Developer Tools",
+    "capabilities": [
+      "MCP Tools",
+      "SSH",
+      "Persistent Sessions",
+      "SCP File Transfer"
+    ],
+    "defaultPrompt": [
+      "Run uname -a on my server.",
+      "Open an SSH session and keep listening for logs.",
+      "Upload a local file to /tmp over SCP."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

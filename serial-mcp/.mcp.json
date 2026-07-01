@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "serial-mcp": {
+      "command": "./scripts/run-server"
+    }
+  }
+}
